@@ -1,0 +1,417 @@
+{
+ "titre": "Tes mocassins en hiver",
+ "meta": "Cours · Chaussures · 25 min",
+ "chapo": "Ce qui rend un mocassin sortable l'hiver : la semelle d'abord, puis le sel, le cuir et l'entretien. Avec les dix paires de ta sélection, leur semelle et leurs prix relevés le 8 décembre 2026.",
+ "img": "img/",
+ "photo_une": {
+  "src": "penny.jpg",
+  "cap": "Un penny loafer brun à semelle de cuir, posé sur un embauchoir en laiton. Photo : Wikipedia-ce, CC0"
+ },
+ "credits_titre": "Sources, liens et détail des relevés : <a href='https://github.com/damienrsl/cours-mocassins-hiver/blob/main/recherche.md'>recherche.md</a>. Prix lus le 08/12/2026 sur les boutiques, depuis l'Europe ; les promos du Black Friday ont bougé depuis le 27/11. Tous les cours : <a href='https://damienrsl.github.io/cours-vetement/'>le hub</a>. Photos Wikimedia Commons :",
+ "credits": [
+  "A Penny Loafer, Wikipedia-ce, CC0",
+  "Presidio Loafer, Robert Sheie, CC BY 2.0",
+  "A brown Loafer Shoes from TODS, Peachyeung316, CC BY-SA 4.0",
+  "Leather Goodyear welt example, Best For My Feet, CC BY-SA 4.0",
+  "Kiwi shoe polish tan 99 cent (reverse), Rjluna2, CC BY-SA 4.0"
+ ],
+ "chapitres": [
+  {
+   "titre": "Réponse",
+   "accroche": "L'hiver ne tue pas un mocassin à cause du froid, mais à cause de sa semelle : en cuir, elle boit l'eau et glisse ; en gomme, elle tient.",
+   "chiffre": {
+    "v": "24 h",
+    "t": "de repos au minimum entre deux ports pour qu'une paire sèche, selon Loake ; 48 h si elle a été trempée."
+   },
+   "paras": [
+    "Un mocassin classique a une semelle de cuir fine. Le cuir absorbe l'eau, ramollit, et glisse sur un sol mouillé ou poli. C'est ça, le vrai problème des jours de pluie, pas la température.",
+    "Une semelle en gomme règle l'essentiel : elle ne boit pas, elle accroche mieux sur sol mouillé. Reste le sel des trottoirs, qui assèche le cuir de la tige, et le cuir lui-même : un daim craint plus l'eau qu'un cuir lisse ciré.",
+    "Dans tes dix paires, quatre ont une semelle de gomme ou de caoutchouc lue sur la fiche (Larson, Larkin, Delapre, Wallace TL), une a du TPU (Duke + Dexter), deux ont une semelle de cuir (Cobra, Jules & Jenn). Trois n'ont aucune semelle indiquée : Osimo, A.P.C., Solovair."
+   ],
+   "note": "Classement d'après les fiches des boutiques le 08/12/2026. « Non précisée » veut dire que la page ne le dit pas, pas que la semelle est mauvaise.",
+   "tableau": {
+    "cols": [
+     "Semelle",
+     "L'hiver, en une ligne"
+    ],
+    "rows": [
+     [
+      "Cuir",
+      "Boit l'eau, glisse : jours secs seulement"
+     ],
+     [
+      "Gomme fine (city)",
+      "Étanche, accroche mieux que le cuir"
+     ],
+     [
+      "Gomme à picots (Dainite)",
+      "Très durable, dure et glissante sous 0 °C"
+     ],
+     [
+      "Crantée (commando, lug)",
+      "Faite pour le mauvais temps, parfois lourde"
+     ]
+    ]
+   },
+   "citation": "Regarde le dessous avant le dessus.",
+   "quiz": [
+    {
+     "q": "Pourquoi un mocassin à semelle de cuir souffre-t-il sous la pluie ?",
+     "options": [
+      "La pluie colle la semelle",
+      "Le cuir de la semelle boit l'eau et glisse",
+      "Le cuir de la semelle est trop épais"
+     ],
+     "bonne": 1,
+     "ok": "Oui : la semelle de cuir absorbe l'eau, ramollit, et accroche mal sur sol mouillé.",
+     "ko": "Non. C'est l'eau absorbée par le cuir de la semelle, avec une adhérence faible sur sol mouillé."
+    }
+   ]
+  },
+  {
+   "titre": "Semelle",
+   "accroche": "Cuir, gomme fine, Dainite, commando : quatre semelles, quatre comportements sur sol mouillé et glacé.",
+   "chiffre": {
+    "v": "0 °C",
+    "t": "sous cette température, la Dainite durcit et devient glissante, d'après le guide Shoegazing."
+   },
+   "paras": [
+    "La semelle de cuir est fine et habillée. Elle « tolère » le sol humide si elle sèche bien, mais elle est peu adaptée à la grosse pluie, dit le blog Shoegazing. Une semelle neuve peut aussi glisser sur sol poli ou mouillé.",
+    "La gomme fine, dite city, est du caoutchouc mince : étanche, avec une meilleure adhérence que le cuir au mouillé. C'est le choix discret pour un mocassin qui reste élégant. Le Topy est une autre solution : un fin caoutchouc collé sur une semelle de cuir.",
+    "La Dainite est le nom d'une gomme à picots de la société britannique Harboro Rubber. Elle est très durable, mais devient dure et glissante sous 0 °C. La Ridgway, du même fabricant, accroche bien dans les bois et sur la glace, mais la neige peut s'y tasser.",
+    "La semelle crantée de type commando vient de Vibram : Vitale Bramani lance la « Carrarmato » en 1937, du nom de la chenille de char. C'est celle des chaussures de montagne. Certaines sont lourdes et rigides, ce qui se voit sur un mocassin souple."
+   ],
+   "note": "Ces comparaisons viennent de guides de passionnés (Shoegazing, The Shoe Snob), pas de tests mesurés. Les « 2 à 3 fois plus durable que le cuir » de Dainite sont une affirmation du fabricant.",
+   "tableau": {
+    "cols": [
+     "Semelle",
+     "Ce qu'on sait"
+    ],
+    "rows": [
+     [
+      "Cuir",
+      "Peu adaptée à la forte pluie"
+     ],
+     [
+      "City / Topy",
+      "Caoutchouc fin, étanche"
+     ],
+     [
+      "Dainite",
+      "Picots, dure sous 0 °C"
+     ],
+     [
+      "Ridgway",
+      "Bien sur glace, la neige s'y tasse"
+     ],
+     [
+      "Commando Vibram",
+      "Crantée, 1937, parfois lourde"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Une semelle en caoutchouc sèche plus lentement : l'humidité ne sort pas par le bas, la semelle et le liège restent humides plus longtemps. Shoegazing conseille deux jours de repos après de longues journées d'hiver. Le Topy porte le nom d'une société française."
+    }
+   ],
+   "citation": "Gomme fine pour l'élégance, crantée pour la neige.",
+   "quiz": [
+    {
+     "q": "Que dit le guide Shoegazing de la Dainite sous 0 °C ?",
+     "options": [
+      "Elle accroche mieux que jamais",
+      "Elle fond au sel",
+      "Elle devient dure et glissante"
+     ],
+     "bonne": 2,
+     "ok": "Oui : très durable, mais dure et glissante sous 0 °C.",
+     "ko": "Non. La Dainite est très durable, mais dure et glissante sous 0 °C."
+    }
+   ]
+  },
+  {
+   "titre": "Sel",
+   "accroche": "Le sel des trottoirs sèche le cuir jusqu'à le faire craquer : on l'enlève avant de cirer, jamais après.",
+   "chiffre": {
+    "v": "1 soir",
+    "t": "le moment que Horween conseille pour passer un chiffon humide l'hiver contre le sel : en fin de journée, pour le cordovan."
+   },
+   "paras": [
+    "Selon Shoegazing, le sel dessèche le cuir, ce qui finit par le faire craquer.",
+    "Le geste : un chiffon humide tiède, de haut en bas, puis un passage sur le bord de semelle. Le guide propose aussi un mélange à parts égales d'eau, de vinaigre et de citron pour les traces tenaces. Un autre résumé note que le vinaigre assèche aussi : on le teste sur un coin caché et on nourrit après.",
+    "Surtout, on n'applique rien avant d'avoir retiré tout le sel. Cirer, nourrir ou imperméabiliser par-dessus l'enferme dans le cuir. Une fois le cuir propre et sec, on nourrit.",
+    "Séchage : papier journal froissé dans la chaussure, puis embauchoirs, loin de toute chaleur. Loake prévient que la chaleur rend le cuir et la semelle cassants. Un radiateur est donc un mauvais séchoir."
+   ],
+   "note": "Le vinaigre est une recommandation d'un seul blog (Shoegazing), nuancée par un second résumé : à tester sur un coin caché. Aucun test indépendant lu.",
+   "liste": [
+    {
+     "titre": "Le soir, quatre gestes",
+     "texte": "Chiffon humide tiède sur la tige et le bord de semelle · papier journal dedans · embauchoirs · repos loin du radiateur."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Shoegazing signale que les cuirs bon marché peuvent relarguer des sels de chrome et tacher. Les embauchoirs en bois absorbent la sueur, cause majeure de pourrissement de la doublure selon Wikipédia (qui cite des blogs)."
+    }
+   ],
+   "citation": "Nettoyer le sel d'abord, cirer ensuite.",
+   "quiz": [
+    {
+     "q": "Tu rentres avec des traces de sel : que fais-tu en premier ?",
+     "options": [
+      "Un chiffon humide pour retirer le sel",
+      "Une couche de cirage pour les cacher",
+      "Un sèche-cheveux"
+     ],
+     "bonne": 0,
+     "ok": "Oui : retirer le sel d'abord, sinon on l'enferme sous le cirage.",
+     "ko": "Non. Cirer scelle le sel dans le cuir, et la chaleur rend le cuir cassant. On commence par un chiffon humide."
+    }
+   ]
+  },
+  {
+   "titre": "Cuir",
+   "accroche": "Cuir lisse, ciré ou daim : le même mocassin ne réagit pas pareil à l'eau, et « cuir véritable » ne dit rien de sa qualité.",
+   "chiffre": {
+    "v": "3",
+    "t": "familles à connaître : lisse, ciré, daim ou nubuck."
+   },
+   "paras": [
+    "Le pleine fleur garde la surface naturelle de la peau et se patine. La fleur corrigée a été poncée pour cacher les défauts, puis teinte. « Cuir véritable » ne désigne aucune qualité précise, rappelle Wikipédia.",
+    "Le cuir lisse reçoit crème et cirage : c'est le plus simple à protéger. Le cirage forme une barrière contre la pluie et les rayures. Un cuir ciré, comme le calf ciré de Crockett & Jones, est annoncé plus résistant à l'eau.",
+    "Le daim est le dessous de la peau, le nubuck le dessus poncé. Ils boivent vite : on les protège avec un spray, qui s'utilise seulement sur daim et nubuck, jamais sur du lisse. Dans ta sélection, l'Osimo de BonneGueule est en cuir suédé et le A.P.C. en daim.",
+    "Le cordovan, cuir de cheval, est naturellement résistant à l'eau, sans être imperméable, dit Gentleman's Gazette. Il coûte nettement plus cher : chez Meermin, 330 à 375 € contre 205 à 220 € en veau."
+   ],
+   "note": "Le prix du cordovan vient de la boutique Meermin lue le 30/11/2026, pour des modèles proches mais pas identiques. Les paires de ta sélection ne sont pas en cordovan.",
+   "tableau": {
+    "cols": [
+     "Cuir",
+     "À retenir"
+    ],
+    "rows": [
+     [
+      "Lisse",
+      "Crème et cirage"
+     ],
+     [
+      "Ciré / graissé",
+      "Plus résistant à l'eau"
+     ],
+     [
+      "Daim, nubuck",
+      "Spray, brosse, boit l'eau"
+     ],
+     [
+      "Cordovan",
+      "Résiste à l'eau, très cher"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "tods.jpg",
+    "cap": "Des mocassins à pampilles en daim beige : la surface veloutée absorbe l'eau et les taches. Photo : Peachyeung316, CC BY-SA 4.0"
+   },
+   "citation": "Lisse : cirage. Daim : spray.",
+   "quiz": [
+    {
+     "q": "Sur quel cuir utilise-t-on un spray d'imperméabilisation ?",
+     "options": [
+      "Tous les cuirs",
+      "Daim et nubuck",
+      "Cuir lisse brillant"
+     ],
+     "bonne": 1,
+     "ok": "Oui : le spray est pour le daim et le nubuck seulement.",
+     "ko": "Non. Le spray est réservé au daim et au nubuck, jamais au cuir lisse ordinaire."
+    }
+   ]
+  },
+  {
+   "titre": "Soin",
+   "accroche": "Une brosse, une crème, un cirage et des embauchoirs : moins de 70 € pour garder une paire des années.",
+   "chiffre": {
+    "v": "5-10",
+    "t": "ports entre deux cirages, d'après le guide d'entretien Shoegazing."
+   },
+   "paras": [
+    "Brosse au crin après chaque port, ou chiffon humide. La crème nourrit, protège et recolore ; le cirage donne le brillant et une barrière. Shoegazing donne une passe de cirage tous les 5 à 10 ports, un entretien complet tous les 3 à 4 mois et un nettoyage complet environ une fois par an.",
+    "Repos : au moins 24 heures entre deux ports pour que la paire sèche, selon Loake, et deux jours si elle a été trempée. Alterner deux paires fait donc partie de l'entretien.",
+    "Chaussettes : Gentleman's Gazette juge « toujours mieux » d'en porter avec du cuir, et propose des chaussettes invisibles pour le look sans chaussettes. Aucune source solide lue ne tranche sur la laine l'hiver.",
+    "Si la semelle s'use : un ressemelage coûte 150 à 220 € pour du cuir cousu, 120 à 150 € pour de la gomme cousue, 26 à 130 € pour de la gomme collée. Une paire collée se ressemelle une à deux fois au maximum."
+   ],
+   "note": "Prix d'entretien de Meermin lus le 30/11/2026 : cirage 7 €, crème 9,50 €, brosse 9 €, embauchoirs en hêtre 35 €. Grille de ressemelage du blog Friptadium (6/11/2026) : repère, pas un tarif national.",
+   "tableau": {
+    "cols": [
+     "Geste",
+     "Fréquence"
+    ],
+    "rows": [
+     [
+      "Brosse ou chiffon",
+      "À chaque port"
+     ],
+     [
+      "Cirage",
+      "Tous les 5 à 10 ports"
+     ],
+     [
+      "Entretien complet",
+      "Tous les 3 à 4 mois"
+     ],
+     [
+      "Repos",
+      "24 h, 48 h si trempée"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "kiwi.jpg",
+    "cap": "Une boîte de cirage marron Kiwi vue de dessus. Photo : Rjluna2, CC BY-SA 4.0"
+   },
+   "citation": "Deux paires qui alternent durent plus longtemps qu'une seule.",
+   "quiz": [
+    {
+     "q": "Combien de temps laisser reposer une paire entre deux ports, au minimum ?",
+     "options": [
+      "1 heure",
+      "1 semaine",
+      "24 heures"
+     ],
+     "bonne": 2,
+     "ok": "Oui : 24 heures au moins (Loake), 48 heures si elle est trempée.",
+     "ko": "Non. Loake donne 24 heures minimum, et Shoegazing 48 heures si la paire a été trempée."
+    }
+   ]
+  },
+  {
+   "titre": "En main",
+   "accroche": "Cinq choses à regarder et à montrer sur la paire, qui disent plus que la fiche produit.",
+   "chiffre": {
+    "v": "5",
+    "t": "détails à vérifier sur la paire, en gros plan."
+   },
+   "paras": [
+    "Retourne la paire : la semelle se voit tout de suite. Cuir lisse et clair, ou gomme noire crantée ? Ce que dit la fiche (« rubber », « cuir ») se confirme en une seconde.",
+    "Regarde le côté : la semelle est-elle cousue (un fil visible sur le pourtour) ou collée (jonction lisse, sans fil) ? Une semelle cousue se ressemelle, une semelle collée seulement une à deux fois.",
+    "Plie la semelle à la main. Une gomme fine se plie sans effort, une commando épaisse résiste : tu sentiras le type de semelle. Regarde l'intérieur : doublure, ou intérieur non doublé comme sur les Weejuns, qui annoncent « breathable, unlined interior ».",
+    "Vérifie le cuir : pores et irrégularités visibles, ou surface très lisse et uniforme ? Les termes ne sont pas réglementés, d'après les guides lus."
+   ],
+   "note": "Aucun geste en boutique ne mesure l'étanchéité : ce sont des indices sur la construction, pas un test.",
+   "liste": [
+    {
+     "titre": "Les cinq gestes",
+     "texte": "1 Retourner la paire · 2 Chercher la couture sur le côté · 3 Plier la semelle · 4 Regarder l'intérieur · 5 Lire la tige et les pores."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Le Cobra de G.H. Bass annonce une semelle de cuir avec un talon en caoutchouc antidérapant et une semelle intermédiaire en caoutchouc : deux matières sous le même pied."
+    }
+   ],
+   "photo": {
+    "src": "welt.jpg",
+    "cap": "Une botte à bout mocassin et semelle crème épaisse, vue de côté : la couture se voit sur le pourtour. Photo : Best For My Feet, CC BY-SA 4.0"
+   },
+   "citation": "Le dessous raconte plus que le dessus.",
+   "quiz": [
+    {
+     "q": "Une semelle collée se ressemelle…",
+     "options": [
+      "Une à deux fois au maximum",
+      "Dix fois",
+      "Jamais, quoi qu'il arrive"
+     ],
+     "bonne": 0,
+     "ok": "Oui : une paire collée se ressemelle une à deux fois, avec perte de qualité.",
+     "ko": "Non. D'après la grille Friptadium, une paire collée se ressemelle une à deux fois au maximum ; seule l'injection ne se ressemelle jamais."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "Dix paires, leur semelle et leur prix du 8 décembre : certains prix du Black Friday ont déjà changé.",
+   "chiffre": {
+    "v": "72 à 195 €",
+    "t": "fourchette des prix lus le 08/12/2026 sur les huit fiches lues."
+   },
+   "paras": [
+    "Voici ta sélection mocassins-10, relue en direct depuis l'Europe le 8 décembre. Plusieurs prix ne sont plus ceux du 27 novembre : le Larkin passe de 156 à 195 €, le Delapre de 132 à 175 €, le Wallace TL de 112 à 99 €, le Jules & Jenn de 105 à 119 €.",
+    "Les semelles viennent des fiches. Larson et Larkin : gomme (Bass écrit « waterproof rubber sole » pour le Larson). Delapre : semelle crantée en caoutchouc. Wallace TL : caoutchouc, tige en veau, doublure cuir. Cobra et Jules & Jenn : cuir. Duke + Dexter : TPU. Osimo, A.P.C., Solovair : non lue.",
+    "Deux alertes sur les prix. Le Cobra s'affichait à 72 € le 08/12 contre 144 € le 27/11 : à revérifier avant de citer un chiffre. Le prix du Duke + Dexter varie selon la lecture (270 à 350) et sa devise n'est pas claire : ne pas le citer sans ouvrir la page."
+   ],
+   "note": "Relevés le 08/12/2026 par le navigateur invisible via le serveur en Europe (page FR). A.P.C. : page introuvable ce jour, le 185 € est celui du 27/11. Solovair : 129 € lu sur nps-solovair.com, sans précision de semelle.",
+   "tableau": {
+    "cols": [
+     "Paire · semelle",
+     "Prix 08/12 (avant)"
+    ],
+    "rows": [
+     [
+      "G.H. Bass Larson penny · gomme",
+      "105 € (210 €)"
+     ],
+     [
+      "G.H. Bass Larkin tassel · gomme",
+      "195 € (156 € le 27/11)"
+     ],
+     [
+      "G.H. Bass Cobra venetian · cuir",
+      "72 € ? (144 € le 27/11)"
+     ],
+     [
+      "Dr. Martens Delapre · caoutchouc",
+      "175 € (132 € le 27/11)"
+     ],
+     [
+      "Henry Stevens Wallace TL · caoutchouc",
+      "99 € (189 €)"
+     ],
+     [
+      "Jules & Jenn urbains · cuir",
+      "119 € (170 €), presque épuisé"
+     ],
+     [
+      "BonneGueule Osimo · non lue",
+      "175 € (385 €)"
+     ],
+     [
+      "Solovair Tassel vegan · non lue",
+      "129 € (179 €)"
+     ],
+     [
+      "A.P.C. daim · non lue",
+      "185 € le 27/11, page absente"
+     ],
+     [
+      "Duke + Dexter Wilde NY · TPU",
+      "prix incertain"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Barré = prix d'origine affiché par la boutique ; la remise annoncée n'est pas un prix constaté dans le temps. Pas de relevé Vinted automatisé : à ouvrir à la main (recherche « penny loafer » ou « mocassin » dans ta pointure), non testé."
+    }
+   ],
+   "photo": {
+    "src": "presidio.jpg",
+    "cap": "Des penny loafers bordeaux sur embauchoirs, semelle noire fine. Photo : Robert Sheie, CC BY 2.0"
+   },
+   "citation": "Un prix n'est vrai que le jour où on l'a lu.",
+   "quiz": [
+    {
+     "q": "Dans ta sélection, quelles paires ont une semelle de cuir lue sur la fiche ?",
+     "options": [
+      "Delapre et Wallace TL",
+      "Cobra et Jules & Jenn",
+      "Larson et Larkin"
+     ],
+     "bonne": 1,
+     "ok": "Oui : Cobra et Jules & Jenn. Larson et Larkin sont en gomme, Delapre et Wallace en caoutchouc.",
+     "ko": "Non. Cobra et Jules & Jenn ont une semelle de cuir ; Larson, Larkin, Delapre et Wallace TL sont en gomme ou caoutchouc."
+    }
+   ]
+  }
+ ]
+}
